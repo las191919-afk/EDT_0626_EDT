@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7eb1a63a-4140-45f1-a056-476ddaf56b60">
+  <producedTypes>
+    <objectType typeId="b031ba9b-c050-46e1-b2ed-0d351bae05c1" valueTypeId="cd6172a3-6a5b-4ce6-9526-6cc1f4583605"/>
+    <refType typeId="f3971b7c-d4d2-44a6-9682-2a3a4838fe61" valueTypeId="d37bbaa2-e34a-423a-be0f-f3b618a09e7e"/>
+    <selectionType typeId="0fef920a-dbdf-4950-bceb-1e5209f74916" valueTypeId="08c1fa61-1751-4308-ac40-edecebc3443c"/>
+    <listType typeId="1b36556b-3186-4be8-8de7-830566a3da09" valueTypeId="4b62bbe2-4e98-4f63-8a87-262081ceeb84"/>
+    <managerType typeId="a016579d-31aa-4da7-afdb-844096258d9d" valueTypeId="0dc1d5ea-7b68-41a4-97af-a748f1e9e7d5"/>
+  </producedTypes>
+  <name>ДвижениеТовара</name>
+  <synonym>
+    <key>ru</key>
+    <value>Движение товара</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.ДвижениеТовара.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="b4e97325-880c-4e85-8e2f-97bf525b059c">
+    <name>НомерДоОтправки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номер до отправки</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>10</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="e86b88fa-6aa8-4b45-95ef-cb98ba06cc31">
+    <name>ДатаДоОтправки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата до отправки</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Document>
